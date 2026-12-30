@@ -1,0 +1,35 @@
+class Solution {
+public:
+    vector<int> spiralOrder(vector<vector<int>>& num) {
+        int m = num.size();
+        int n = num[0].size();
+        int top = 0;
+        int bottom = m - 1;
+        int left = 0;
+        int right = n - 1;
+        vector<int> ans;
+        while (top <= bottom && left <= right) {
+            for (int col = left; col <= right; col++) {
+                ans.push_back(num[top][col]);
+            }
+            top++;
+            for (int row = top; row <= bottom; row++) {
+                ans.push_back(num[row][right]);
+            }
+            right--;
+            if (top <= bottom) {
+                for (int col = right; col >= left; col--) {
+                    ans.push_back(num[bottom][col]);
+                }
+                bottom--;
+            }
+            if (left <= right) {
+                for (int row = bottom; row >= top; row--) {
+                    ans.push_back(num[row][left]);
+                }
+                left++;
+            }
+        }
+        return ans;
+    }
+};
