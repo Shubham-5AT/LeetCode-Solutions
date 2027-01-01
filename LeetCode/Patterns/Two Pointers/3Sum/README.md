@@ -1,6 +1,6 @@
 # 📝 3Sum (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/3sum/solutions/5055810/video-two-pointer-solution-by-niits-cl7y/)
+🔗 [Problem Link](https://leetcode.com/problems/3sum/solutions/)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Medium-orange) ![Language](https://img.shields.io/badge/Language-C++-blue)
 
