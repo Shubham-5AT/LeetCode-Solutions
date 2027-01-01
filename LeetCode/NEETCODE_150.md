@@ -23,7 +23,7 @@ Track your progress on the NeetCode 150 roadmap practice problems.
 ### 📂 Two Pointers
 - [ ] Valid Palindrome
 - [ ] Two Sum II - Input Array Is Sorted
-- [x] [3Sum](./C++/Medium/15. 3Sum/)
+- [x] [3Sum](./C++/Medium/3Sum/)
 - [ ] Container With Most Water
 - [ ] Trapping Rain Water
 
